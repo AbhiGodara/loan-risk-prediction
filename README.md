@@ -2,7 +2,7 @@
 
 An interactive web application that predicts loan repayment probability and provides model insights using machine learning. Built with XGBoost and Streamlit.
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://loan-repayment-risk-app.streamlit.app/)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://loan-risk-predicting.streamlit.app/)
 [![Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/abhishekgodara/ps-s5e11-xgb-lgb-ensemble)
 
 ## About the Application
@@ -57,7 +57,7 @@ The model uses 20 carefully engineered features:
 ## Live Demo
 
 Try the live app here:  
-**[https://your-app-name.streamlit.app](https://loan-repayment-risk-app.streamlit.app/)**
+**[https://loan-risk-predicting.streamlit.app/](https://loan-risk-predicting.streamlit.app/)**
 
 ## Project Structure
 

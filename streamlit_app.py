@@ -89,14 +89,17 @@ def scale(val, mean, std):
 
 @st.cache_resource
 def load_model():
-    model = xgb.XGBClassifier()
-    model.load_model(XGB_PATH)
-    return model
+    booster = xgb.Booster()
+    booster.load_model(XGB_PATH)
+    return booster
 
 def predict_and_explain(model, X):
     X = X.reindex(columns=FINAL_FEATURES, fill_value=0)
 
-    prob = model.predict_proba(X)[:, 1][0]
+    # prob = model.predict_proba(X)[:, 1][0]
+    dmat = xgb.DMatrix(X)
+    prob = model.predict(dmat)[0]
+
 
     explainer = shap.TreeExplainer(model)
     shap_values = explainer.shap_values(X)
